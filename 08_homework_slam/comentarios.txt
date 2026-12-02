@@ -1,9 +1,0 @@
-[general]
-
-[cartographer]
-
-[toolbox]
-
-[rtabmap]
-
-[conclusion]
